@@ -1,0 +1,49 @@
+<!-- Ruta /login/. La lógica de los botones está en auth-demo.js -->
+<div class="page" data-name="login">
+  <div class="navbar">
+    <div class="navbar-inner">
+      <div class="left">
+        <a href="#" class="link back"><span>Atrás</span></a>
+      </div>
+      <div class="title">Verificar identidad</div>
+    </div>
+  </div>
+
+  <div class="page-content">
+    <div class="block-title">Paso 1: iniciar sesión</div>
+    <div class="list">
+      <ul>
+        <li class="item-content item-input">
+          <div class="item-inner">
+            <div class="item-title item-label">Usuario</div>
+            <div class="item-input-wrap">
+              <input type="text" name="username" placeholder="Usuario" autocomplete="off">
+            </div>
+          </div>
+        </li>
+        <li class="item-content item-input">
+          <div class="item-inner">
+            <div class="item-title item-label">Clave</div>
+            <div class="item-input-wrap">
+              <input type="password" name="password" placeholder="Clave" autocomplete="off">
+            </div>
+          </div>
+        </li>
+      </ul>
+    </div>
+    <div class="block">
+      <a href="#" class="button button-fill" id="login-button">Iniciar sesión</a>
+    </div>
+    <div class="block" id="session-status">Sin sesión iniciada.</div>
+    <div class="block-footer">
+      Cuenta de prueba (demostración pública de DummyJSON):<br>
+      Usuario: <strong>emilys</strong> · Clave: <strong>emilyspass</strong>
+    </div>
+
+    <div class="block-title">Paso 2: verificar identidad</div>
+    <div class="block">
+      <a href="#" class="button button-outline" id="verify-button">Verificar identidad</a>
+    </div>
+    <div class="block" id="auth-result"></div>
+  </div>
+</div>

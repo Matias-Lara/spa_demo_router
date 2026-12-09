@@ -1,0 +1,16 @@
+{
+  "name": "spa_demo",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "py -m http.server 8000",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "framework7": "^3.6.7"
+  }
+}

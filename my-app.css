@@ -1,0 +1,84 @@
+.panel-left {
+  border-right: 1px solid #c4c4c4;
+}
+
+/* El botón "Menú" solo hace falta cuando el panel izquierdo está oculto (pantalla menor a 960px) */
+@media (min-width: 960px) {
+  .view-main .navbar .panel-open {
+    display: none;
+  }
+}
+
+/* Mensajes de error */
+#results-title.error,
+#generation-list .error,
+#detail-body .error {
+  color: #d32f2f;
+}
+
+#pokemon-list {
+  border: 1px solid #c4c4c4;
+  border-radius: 6px;
+  margin-left: 16px;
+  margin-right: 16px;
+}
+
+/* Popup de detalle */
+
+/* "#25 pikachu" -> "#25 Pikachu" */
+#detail-title {
+  text-transform: capitalize;
+}
+
+.detail {
+  text-align: center;
+}
+
+.detail-image {
+  width: 200px;
+  height: 200px;
+}
+
+/* Una fila por estadística: nombre | valor | barra */
+.stat-row {
+  display: grid;
+  grid-template-columns: 110px 36px 1fr;
+  align-items: center;
+  gap: 8px;
+  text-align: left;
+  margin-bottom: 6px;
+}
+
+.stat-bar {
+  height: 8px;
+  background: #e0e0e0;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.stat-bar div {
+  height: 100%;
+  background: #2196f3;
+}
+
+/* Página de verificación de identidad */
+
+#session-status.success,
+#auth-result .success {
+  color: #2e7d32;
+}
+
+#session-status.error,
+#auth-result .error {
+  color: #d32f2f;
+}
+
+.request-log {
+  margin: 8px 0 0;
+  padding: 8px;
+  background: #f4f4f4;
+  border-radius: 6px;
+  font-size: 12px;
+  white-space: pre-wrap;
+  word-break: break-all;
+}
